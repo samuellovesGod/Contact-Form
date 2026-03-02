@@ -1,0 +1,59 @@
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+           <title>contact form</title>
+            <h1>Contact Us</h1>
+        </header>
+
+        <form>
+            <!-- First and Last Name Row -->
+            <div class="row">
+                <div class="input-group">
+                    <label for="first-name">First Name</label>
+                    <input type="text" id="first-name" name="first_name" required>
+                </div>
+                <div class="input-group">
+                    <label for="last-name">Last Name</label>
+                    <input type="text" id="last-name" name="last_name" required>
+                </div>
+            </div>
+
+            <!-- Email Address Row -->
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Query Type Row -->
+            <label>Query Type</label>
+            <div class="row">
+                <div class="radio-group">
+                    <input type="radio" id="general" name="query_type" value="general">
+                    <label for="general" class="radio-label">General Enquiry</label>
+                </div>
+                <div class="radio-group">
+                    <input type="radio" id="support" name="query_type" value="support">
+                    <label for="support" class="radio-label">Support Request</label>
+                </div>
+            </div>
+
+            <!-- Message Row -->
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <!-- Checkbox Row -->
+            <div class="checkbox-container">
+                <input type="checkbox" id="consent" required>
+                <label for="consent" class="small-label">I consent to being contacted by the team</label>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
